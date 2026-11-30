@@ -363,10 +363,22 @@ h2 {
 
 
  .container {
+  max-width: 1200;
   display: flex; 
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
+  margin: 0 auto;
  }
+
+ .container2,
+ .container3 {
+  width: 50%;
+  margin: 40px;
+  margin-bottom: 10px;
+ }
+ 
+ 
+ 
 
  .row {
   width: 100%;
@@ -386,14 +398,18 @@ h2 {
 .section__title-easy {
   font-size: 20px;
   color:#243e63;
-  margin: 32px 0px;
+  margin: 0 0 8px;
 
 }
-.step__title {
+.section__title {
   color:#243e63;
-  font-weight: 600;
-  font-size: 20px;
+  font-weight: bold;
+  font-size: 48px;
   line-height: 1;
+  margin: 20px;
+}
+#Easy .section__title .purple {
+  display: inline;
 }
 .no__steps {
   display: flex;
@@ -406,7 +422,54 @@ h2 {
 .step__para {
   color:#718096;
   font-size: 14px;
-  margin: 12px 0px 0px;
+  margin-bottom: 10px;
+}
+/* VALUES */
+
+.row {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto 0; 
+}
+.container {
+  max-width: 1200px;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  margin: 0 auto;
+}
+.flex-container {
+  display: flex;
+  align-items: center;
+}
+.container2,
+.container3 {
+  width: 50%;
+  margin: 10px;
+  margin-bottom: 10px;
+}
+.section__tag {
+  color:#6415ff;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+#Our .section__title .purple {
+  display: inline;
+}
+.section__subtitle-Lorem {
+  margin-bottom: 32px;
+}
+.value__list {
+  display: flex;
+}
+.value__img {
+  width: 30px;
+  height: 30px;
+  background-color: #9ae6b4;
+  color: #243e63;
+  align-items: center;
 }
 
 /* Plans Available */
