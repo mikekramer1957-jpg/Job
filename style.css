@@ -463,9 +463,12 @@ h2 {
 }
 .value__list {
   display: flex;
+  gap: 24px;
 }
 .value {
   display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 .value__top {
   display:flex;
