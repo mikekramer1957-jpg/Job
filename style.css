@@ -464,6 +464,7 @@ h2 {
 .value__list {
   display: flex;
   gap: 24px;
+  margin-bottom: 32px;
 }
 .value {
   display: flex;
@@ -506,6 +507,29 @@ h2 {
 .value__name {
   display: flex;
 }
+.learn__button {
+  padding: 8px 32px;
+  border: 1px solid blue;
+  border-radius: 50px;
+  color: white;
+  height: calc (100%-16px);
+  position: relative;
+  background-color: blue;
+  margin-left: 20px;
+}
+.learn__button-2 {
+  background-color:#6415ff;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 500px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: bold;
+  transition:all 300ms ease;
+  cursor: pointer;
+}
+
+
 
 /* Plans Available */
 
@@ -645,25 +669,41 @@ color: white;
 
 /*TESTIMONIALS */
 .container {
+  max-width: 1200px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 0 auto;
+}
+.row {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.flex-container {
   display:flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.container2 {
+  width: 40%;
+  margin: 10px;
+  margin-bottom: 10px;
+}
+container3 {
+  width: 60%;
+  margin: 10px;
+  margin-bottom: 10px;
 }
 
-.testimonial__title {
-  font-size: 16px;
-}
-.testimonial__text {
-  font-size: 32px; /*smaller than the title */
-  font-weight: bold;
-  color: #333; /*change color as needed */
-  margin-top: 10px; /* adds space above paragraph */
-}
 
 /*Treact */
 
 .container {
   display: flex;
   align-items: center;
+  margin-bottom: 20px;
 }
 
 .header__container1 { 
